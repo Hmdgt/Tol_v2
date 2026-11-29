@@ -684,3 +684,5 @@ Stacktrace:
 [2026-11-29 01:45:17] [santacasa] Resultado do concurso 095/2026 adicionado ao JSON totoloto_sc_2026.
 [2026-11-29 02:52:05] [totoloto] Scraping via HTTP bem-sucedido
 [2026-11-29 02:52:05] [santacasa] Concurso 095/2026 já está completo.
+[2026-11-29 03:36:59] [totoloto] Scraping via HTTP bem-sucedido
+[2026-11-29 03:36:59] [santacasa] Concurso 095/2026 já está completo.
