@@ -1,13 +1,13 @@
-Concurso: 094/2026
-Data: 25/11/2026
-Números: 4 10 21 29 45
-Especial: 2
+Concurso: 095/2026
+Data: 28/11/2026
+Números: 6 9 16 19 30
+Especial: 9
 ----------------------------------------
 Prémios:
-1.� Pr�mio - 5 N�meros + N� da Sorte | Vencedores: 0 | Valor: (1)
-2.� Pr�mio - 5 N�meros | Vencedores: 0 | Valor: (2)
-3.� Pr�mio - 4 N�meros | Vencedores: 115 | Valor: € 375,23
-4.� Pr�mio - 3 N�meros | Vencedores: 4.864 | Valor: € 4,92
-5.� Pr�mio - 2 N�meros | Vencedores: 69.639 | Valor: € 2,06
-N� da Sorte - N� da Sorte | Vencedores: 54.915 | Valor: Reembolso do valor da aposta de Totoloto
+1.� Pr�mio - 5 N�meros + N� da Sorte | Vencedores: 1 | Valor: € 5.570.201,97
+2.� Pr�mio - 5 N�meros | Vencedores: 4 | Valor: € 5.801,40
+3.� Pr�mio - 4 N�meros | Vencedores: 282 | Valor: € 102,86
+4.� Pr�mio - 3 N�meros | Vencedores: 8.107 | Valor: € 3,57
+5.� Pr�mio - 2 N�meros | Vencedores: 95.231 | Valor: € 1,82
+N� da Sorte - N� da Sorte | Vencedores: 96.294 | Valor: Reembolso do valor da aposta de Totoloto
 ----------------------------------------
