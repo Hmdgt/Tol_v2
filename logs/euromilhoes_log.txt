@@ -297,3 +297,4 @@
 [2026-12-02 16:31:23] [euromilhoes] Resultado do concurso 096/2026 adicionado ao JSON euromilhoes_2026.
 [2026-12-02 17:07:18] [euromilhoes] Concurso 096/2026 já está completo. Nada a atualizar.
 [2026-12-02 18:00:38] [euromilhoes] Concurso 096/2026 já está completo. Nada a atualizar.
+[2026-12-03 12:09:14] [euromilhoes] Concurso 096/2026 já está completo. Nada a atualizar.
