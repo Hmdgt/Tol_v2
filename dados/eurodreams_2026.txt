@@ -1,15 +1,15 @@
-Concurso: 096/2026
-Data: 30/11/2026
-Chave: 2 23 27 30 36 37 + 5
-Ordem de saída: 37 30 23 27 2 36 + 5
-Números: 02 23 27 30 36 37
-Dream: 5
+Concurso: 097/2026
+Data: 03/12/2026
+Chave: 13 21 26 35 37 38 + 3
+Ordem de saída: 13 26 38 35 21 37 + 3
+Números: 13 21 26 35 37 38
+Dream: 3
 ----------------------------------------
 Prémios:
-1.º Prémio - 6 Números + 1 Nº de Sonho | PT: 0 | EU: 0 | Valor: € 50.000/mês x 30 anos
+1.º Prémio - 6 Números + 1 Nº de Sonho | PT: 0 | EU: 1 | Valor: € 50.000/mês x 30 anos
 2.º Prémio - 6 Números | PT: 0 | EU: 0 | Valor: € 2.000/mês x 5 anos
-3.º Prémio - 5 Números | PT: 16 | EU: 89 | Valor: € 811,23
-4.º Prémio - 4 Números | PT: 795 | EU: 4.539 | Valor: € 44,59
-5.º Prémio - 3 Números | PT: 11.878 | EU: 70.208 | Valor: € 6,05
-6.º Prémio - 2 Números | PT: 74.079 | EU: 433.746 | Valor: € 2,50
+3.º Prémio - 5 Números | PT: 16 | EU: 108 | Valor: € 717,90
+4.º Prémio - 4 Números | PT: 915 | EU: 5.495 | Valor: € 39,55
+5.º Prémio - 3 Números | PT: 13.049 | EU: 78.464 | Valor: € 5,81
+6.º Prémio - 2 Números | PT: 77.303 | EU: 466.578 | Valor: € 2,50
 ----------------------------------------
