@@ -1,13 +1,13 @@
-Concurso: 098/2026
-Data: 09/12/2026
-Números: 12 18 30 36 44
-Especial: 1
+Concurso: 099/2026
+Data: 12/12/2026
+Números: 13 18 21 34 35
+Especial: 7
 ----------------------------------------
 Prémios:
 1.� Pr�mio - 5 N�meros + N� da Sorte | Vencedores: 0 | Valor: (1)
 2.� Pr�mio - 5 N�meros | Vencedores: 0 | Valor: (2)
-3.� Pr�mio - 4 N�meros | Vencedores: 136 | Valor: € 309,22
-4.� Pr�mio - 3 N�meros | Vencedores: 4.109 | Valor: € 5,68
-5.� Pr�mio - 2 N�meros | Vencedores: 60.278 | Valor: € 2,32
-N� da Sorte - N� da Sorte | Vencedores: 50.024 | Valor: Reembolso do valor da aposta de Totoloto
+3.� Pr�mio - 4 N�meros | Vencedores: 119 | Valor: € 429,76
+4.� Pr�mio - 3 N�meros | Vencedores: 5.995 | Valor: € 4,73
+5.� Pr�mio - 2 N�meros | Vencedores: 81.950 | Valor: € 2,08
+N� da Sorte - N� da Sorte | Vencedores: 156.414 | Valor: Reembolso do valor da aposta de Totoloto
 ----------------------------------------
