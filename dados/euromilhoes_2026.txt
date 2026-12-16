@@ -1,20 +1,20 @@
-Concurso: 099/2026
-Data: 11/12/2026
-Chave: 22 25 32 37 39 + 3 4
-Ordem de saída: 37 22 39 25 32 + 3 4
+Concurso: 100/2026
+Data: 15/12/2026
+Chave: 11 19 25 43 50 + 2 6
+Ordem de saída: 43 25 50 19 11 + 2 6
 ----------------------------------------
 Prémios:
-1.º Prémio - 5 Números + 2 Estrelas | PT: 0 | EU: 1 | Valor: (1) € 157.606.502,00
-2.º Prémio - 5 Números + 1 Estrela | PT: 0 | EU: 4 | Valor: € 246.297,04
-3.º Prémio - 5 Números + 0 Estrelas | PT: 1 | EU: 5 | Valor: € 46.050,94
-4.º Prémio - 4 Números + 2 Estrelas | PT: 4 | EU: 48 | Valor: € 1.494,13
-5.º Prémio - 4 Números + 1 Estrela | PT: 60 | EU: 984 | Valor: € 134,26
-6.º Prémio - 3 Números + 2 Estrelas | PT: 136 | EU: 2.069 | Valor: € 67,50
-7.º Prémio - 4 Números + 0 Estrelas | PT: 103 | EU: 2.017 | Valor: € 48,65
-8.º Prémio - 2 Números + 2 Estrelas | PT: 2.337 | EU: 30.607 | Valor: € 16,03
-9.º Prémio - 3 Números + 1 Estrela | PT: 3.071 | EU: 44.515 | Valor: € 12,29
-10.º Prémio - 3 Números + 0 Estrelas | PT: 6.569 | EU: 93.527 | Valor: € 10,89
-11.º Prémio - 1 Número + 2 Estrelas | PT: 12.649 | EU: 168.254 | Valor: € 7,33
-12.º Prémio - 2 Números + 1 Estrela | PT: 51.009 | EU: 682.867 | Valor: € 5,69
-13.º Prémio - 2 Números + 0 Estrelas | PT: 105.238 | EU: 1.420.182 | Valor: € 4,40
+1.º Prémio - 5 Números + 2 Estrelas | PT: 0 | EU: 0 | Valor: (1)
+2.º Prémio - 5 Números + 1 Estrela | PT: 0 | EU: 0 | Valor: (2)
+3.º Prémio - 5 Números + 0 Estrelas | PT: 0 | EU: 5 | Valor: € 117.031,86
+4.º Prémio - 4 Números + 2 Estrelas | PT: 3 | EU: 23 | Valor: € 1.501,21
+5.º Prémio - 4 Números + 1 Estrela | PT: 41 | EU: 505 | Valor: € 125,94
+6.º Prémio - 3 Números + 2 Estrelas | PT: 104 | EU: 1.226 | Valor: € 54,84
+7.º Prémio - 4 Números + 0 Estrelas | PT: 80 | EU: 997 | Valor: € 47,39
+8.º Prémio - 2 Números + 2 Estrelas | PT: 1.691 | EU: 19.050 | Valor: € 12,40
+9.º Prémio - 3 Números + 1 Estrela | PT: 2.035 | EU: 22.803 | Valor: € 11,55
+10.º Prémio - 3 Números + 0 Estrelas | PT: 4.411 | EU: 49.987 | Valor: € 9,81
+11.º Prémio - 1 Número + 2 Estrelas | PT: 9.663 | EU: 102.330 | Valor: € 5,80
+12.º Prémio - 2 Números + 1 Estrela | PT: 29.867 | EU: 344.538 | Valor: € 5,43
+13.º Prémio - 2 Números + 0 Estrelas | PT: 66.415 | EU: 745.164 | Valor: € 4,04
 ----------------------------------------
