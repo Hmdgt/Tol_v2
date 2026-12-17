@@ -724,3 +724,27 @@ Stacktrace:
 [2026-12-17 01:39:09] [santacasa] Resultado do concurso 100/2026 adicionado ao JSON totoloto_sc_2026.
 [2026-12-17 02:01:27] [totoloto] Scraping via HTTP bem-sucedido
 [2026-12-17 02:01:27] [santacasa] Concurso 100/2026 já está completo.
+[2026-12-17 02:58:26] [totoloto] HTTP falhou: HTTP 404. A tentar Selenium.
+[2026-12-17 02:58:55] [totoloto] Falha total: Message: 
+Stacktrace:
+#0 0x56c7571be87a <unknown>
+#1 0x56c7569a9f75 <unknown>
+#2 0x56c7569eb2f1 <unknown>
+#3 0x56c7569eb4e1 <unknown>
+#4 0x56c756a29984 <unknown>
+#5 0x56c756a28003 <unknown>
+#6 0x56c756a27911 <unknown>
+#7 0x56c7569e2147 <unknown>
+#8 0x56c7569e145e <unknown>
+#9 0x56c7569e1f31 <unknown>
+#10 0x56c7571801ac <unknown>
+#11 0x56c75717e9eb <unknown>
+#12 0x56c7571696d8 <unknown>
+#13 0x56c75717f61a <unknown>
+#14 0x56c757151fb9 <unknown>
+#15 0x56c7571a7ff8 <unknown>
+#16 0x56c7571a8195 <unknown>
+#17 0x56c7571bd142 <unknown>
+#18 0x7db0a42abdeb <unknown>
+#19 0x7db0a433f4dc <unknown>
+
