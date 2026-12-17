@@ -748,3 +748,5 @@ Stacktrace:
 #18 0x7db0a42abdeb <unknown>
 #19 0x7db0a433f4dc <unknown>
 
+[2026-12-17 16:16:59] [totoloto] Scraping via HTTP bem-sucedido
+[2026-12-17 16:16:59] [santacasa] Concurso 100/2026 já está completo.
