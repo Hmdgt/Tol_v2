@@ -1,15 +1,15 @@
-Concurso: 100/2026
-Data: 14/12/2026
-Chave: 6 12 16 20 30 37 + 1
-Ordem de saída: 30 37 12 20 6 16 + 1
-Números: 06 12 16 20 30 37
-Dream: 1
+Concurso: 101/2026
+Data: 17/12/2026
+Chave: 8 13 21 29 33 34 + 5
+Ordem de saída: 8 29 13 34 21 33 + 5
+Números: 08 13 21 29 33 34
+Dream: 5
 ----------------------------------------
 Prémios:
-1.º Prémio - 6 Números + 1 Nº de Sonho | PT: 0 | EU: 1 | Valor: € 20.000/mês x 30 anos
-2.º Prémio - 6 Números | PT: 0 | EU: 1 | Valor: € 2.000/mês x 5 anos
-3.º Prémio - 5 Números | PT: 17 | EU: 89 | Valor: € 658,77
-4.º Prémio - 4 Números | PT: 860 | EU: 4.498 | Valor: € 36,54
-5.º Prémio - 3 Números | PT: 12.211 | EU: 64.497 | Valor: € 5,35
-6.º Prémio - 2 Números | PT: 69.743 | EU: 377.029 | Valor: € 2,50
+1.º Prémio - 6 Números + 1 Nº de Sonho | PT: 0 | EU: 0 | Valor: € 20.000/mês x 30 anos
+2.º Prémio - 6 Números | PT: 0 | EU: 0 | Valor: € 2.000/mês x 5 anos
+3.º Prémio - 5 Números | PT: 22 | EU: 120 | Valor: € 488,61
+4.º Prémio - 4 Números | PT: 846 | EU: 4.972 | Valor: € 33,05
+5.º Prémio - 3 Números | PT: 12.046 | EU: 70.040 | Valor: € 4,92
+6.º Prémio - 2 Números | PT: 70.676 | EU: 409.644 | Valor: € 2,50
 ----------------------------------------
