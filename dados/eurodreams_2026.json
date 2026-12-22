@@ -5368,6 +5368,65 @@
           "valor": "€ 2,50"
         }
       ]
+    },
+    {
+      "concurso": "102/2026",
+      "data": "21/12/2026",
+      "chave_ordenada": "1 6 11 20 32 38 + 1",
+      "chave_saida": "11 20 1 38 6 32 + 1",
+      "numeros": [
+        "01",
+        "06",
+        "11",
+        "20",
+        "32",
+        "38"
+      ],
+      "dream": "1",
+      "premios": [
+        {
+          "premio": "1.º Prémio",
+          "descricao": "6 Números + 1 Nº de Sonho",
+          "vencedores_pt": "0",
+          "vencedores_eu": "0",
+          "valor": "€ 20.000/mês x 30 anos"
+        },
+        {
+          "premio": "2.º Prémio",
+          "descricao": "6 Números",
+          "vencedores_pt": "0",
+          "vencedores_eu": "0",
+          "valor": "€ 2.000/mês x 5 anos"
+        },
+        {
+          "premio": "3.º Prémio",
+          "descricao": "5 Números",
+          "vencedores_pt": "30",
+          "vencedores_eu": "118",
+          "valor": "€ 507,64"
+        },
+        {
+          "premio": "4.º Prémio",
+          "descricao": "4 Números",
+          "vencedores_pt": "757",
+          "vencedores_eu": "3.996",
+          "valor": "€ 42,02"
+        },
+        {
+          "premio": "5.º Prémio",
+          "descricao": "3 Números",
+          "vencedores_pt": "10.938",
+          "vencedores_eu": "59.469",
+          "valor": "€ 5,92"
+        },
+        {
+          "premio": "6.º Prémio",
+          "descricao": "2 Números",
+          "vencedores_pt": "66.345",
+          "vencedores_eu": "360.486",
+          "valor": "€ 2,50"
+        }
+      ]
     }
   ]
 }
