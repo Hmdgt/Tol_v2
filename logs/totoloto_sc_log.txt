@@ -767,3 +767,5 @@ Stacktrace:
 [2026-12-24 02:12:58] [santacasa] Concurso 102/2026 atualizado com novos dados!
 [2026-12-24 03:00:05] [totoloto] Scraping via HTTP bem-sucedido
 [2026-12-24 03:00:05] [santacasa] Concurso 102/2026 já está completo.
+[2026-12-24 17:00:54] [totoloto] Scraping via HTTP bem-sucedido
+[2026-12-24 17:00:54] [santacasa] Concurso 102/2026 já está completo.
