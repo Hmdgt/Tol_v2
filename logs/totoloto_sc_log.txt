@@ -765,3 +765,5 @@ Stacktrace:
 [2026-12-24 00:58:48] [santacasa] Resultado do concurso 102/2026 adicionado ao JSON totoloto_sc_2026.
 [2026-12-24 02:12:58] [totoloto] Scraping via HTTP bem-sucedido
 [2026-12-24 02:12:58] [santacasa] Concurso 102/2026 atualizado com novos dados!
+[2026-12-24 03:00:05] [totoloto] Scraping via HTTP bem-sucedido
+[2026-12-24 03:00:05] [santacasa] Concurso 102/2026 já está completo.
