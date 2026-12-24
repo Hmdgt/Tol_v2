@@ -1,50 +1,13 @@
 {
-  "concurso": "101/2026",
-  "data": "19/12/2026",
+  "concurso": "102/2026",
+  "data": "23/12/2026",
   "numeros": [
-    5,
     8,
-    14,
-    21,
-    41
+    16,
+    23,
+    29,
+    47
   ],
-  "especial": 10,
-  "premios": [
-    {
-      "premio": "1.� Pr�mio",
-      "descricao": "5 N�meros + N� da Sorte",
-      "vencedores": "0",
-      "valor": "(1)"
-    },
-    {
-      "premio": "2.� Pr�mio",
-      "descricao": "5 N�meros",
-      "vencedores": "0",
-      "valor": "(2)"
-    },
-    {
-      "premio": "3.� Pr�mio",
-      "descricao": "4 N�meros",
-      "vencedores": "152",
-      "valor": "€ 330,56"
-    },
-    {
-      "premio": "4.� Pr�mio",
-      "descricao": "3 N�meros",
-      "vencedores": "6.318",
-      "valor": "€ 4,41"
-    },
-    {
-      "premio": "5.� Pr�mio",
-      "descricao": "2 N�meros",
-      "vencedores": "82.543",
-      "valor": "€ 2,02"
-    },
-    {
-      "premio": "N� da Sorte",
-      "descricao": "N� da Sorte",
-      "vencedores": "79.481",
-      "valor": "Reembolso do valor da aposta de Totoloto"
-    }
-  ]
+  "especial": 8,
+  "premios": []
 }

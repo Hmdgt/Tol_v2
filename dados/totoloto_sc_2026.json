@@ -4549,6 +4549,19 @@
           "valor": "Reembolso do valor da aposta de Totoloto"
         }
       ]
+    },
+    {
+      "concurso": "102/2026",
+      "data": "23/12/2026",
+      "numeros": [
+        8,
+        16,
+        23,
+        29,
+        47
+      ],
+      "especial": 8,
+      "premios": []
     }
   ]
 }
