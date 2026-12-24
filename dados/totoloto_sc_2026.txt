@@ -4,4 +4,10 @@ Números: 8 16 23 29 47
 Especial: 8
 ----------------------------------------
 Prémios:
+1.� Pr�mio - 5 N�meros + N� da Sorte | Vencedores: 0 | Valor: (1)
+2.� Pr�mio - 5 N�meros | Vencedores: 1 | Valor: € 19.748,97
+3.� Pr�mio - 4 N�meros | Vencedores: 103 | Valor: € 239,67
+4.� Pr�mio - 3 N�meros | Vencedores: 4.873 | Valor: € 5,06
+5.� Pr�mio - 2 N�meros | Vencedores: 68.248 | Valor: € 2,17
+N� da Sorte - N� da Sorte | Vencedores: 86.129 | Valor: Reembolso do valor da aposta de Totoloto
 ----------------------------------------

@@ -763,3 +763,5 @@ Stacktrace:
 [2026-12-24 00:58:37] [totoloto] HTTP falhou: Prémios não encontrados. A tentar Selenium.
 [2026-12-24 00:58:48] [totoloto] Scraping via Selenium bem-sucedido
 [2026-12-24 00:58:48] [santacasa] Resultado do concurso 102/2026 adicionado ao JSON totoloto_sc_2026.
+[2026-12-24 02:12:58] [totoloto] Scraping via HTTP bem-sucedido
+[2026-12-24 02:12:58] [santacasa] Concurso 102/2026 atualizado com novos dados!
