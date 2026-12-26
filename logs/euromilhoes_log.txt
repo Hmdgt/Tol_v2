@@ -323,3 +323,4 @@
 [2026-12-23 16:56:51] [euromilhoes] Concurso 102/2026 já está completo. Nada a atualizar.
 [2026-12-26 00:58:47] [euromilhoes] Resultado do concurso 103/2026 adicionado ao JSON euromilhoes_2026.
 [2026-12-26 01:59:09] [euromilhoes] Concurso 103/2026 já está completo. Nada a atualizar.
+[2026-12-26 02:47:52] [euromilhoes] Concurso 103/2026 já está completo. Nada a atualizar.
