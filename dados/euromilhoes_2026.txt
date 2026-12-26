@@ -1,20 +1,20 @@
-Concurso: 102/2026
-Data: 22/12/2026
-Chave: 3 14 18 19 36 + 4 6
-Ordem de saída: 19 3 18 36 14 + 6 4
+Concurso: 103/2026
+Data: 25/12/2026
+Chave: 7 16 27 39 41 + 1 3
+Ordem de saída: 27 16 41 7 39 + 1 3
 ----------------------------------------
 Prémios:
-1.º Prémio - 5 Números + 2 Estrelas | PT: 0 | EU: 0 | Valor: (1)
-2.º Prémio - 5 Números + 1 Estrela | PT: 0 | EU: 0 | Valor: (2)
-3.º Prémio - 5 Números + 0 Estrelas | PT: 0 | EU: 4 | Valor: € 163.534,03
-4.º Prémio - 4 Números + 2 Estrelas | PT: 2 | EU: 36 | Valor: € 1.072,16
-5.º Prémio - 4 Números + 1 Estrela | PT: 33 | EU: 550 | Valor: € 129,27
-6.º Prémio - 3 Números + 2 Estrelas | PT: 117 | EU: 1.505 | Valor: € 49,94
-7.º Prémio - 4 Números + 0 Estrelas | PT: 86 | EU: 1.163 | Valor: € 45,41
-8.º Prémio - 2 Números + 2 Estrelas | PT: 1.708 | EU: 21.032 | Valor: € 12,55
-9.º Prémio - 3 Números + 1 Estrela | PT: 2.131 | EU: 27.205 | Valor: € 10,82
-10.º Prémio - 3 Números + 0 Estrelas | PT: 4.830 | EU: 59.761 | Valor: € 9,17
-11.º Prémio - 1 Número + 2 Estrelas | PT: 9.149 | EU: 111.690 | Valor: € 5,94
-12.º Prémio - 2 Números + 1 Estrela | PT: 30.919 | EU: 398.739 | Valor: € 5,24
-13.º Prémio - 2 Números + 0 Estrelas | PT: 73.478 | EU: 881.510 | Valor: € 3,82
+1.º Prémio - 5 Números + 2 Estrelas | PT: 0 | EU: 1 | Valor: € 53.926.034,00
+2.º Prémio - 5 Números + 1 Estrela | PT: 0 | EU: 4 | Valor: € 189.424,68
+3.º Prémio - 5 Números + 0 Estrelas | PT: 4 | EU: 14 | Valor: € 12.649,04
+4.º Prémio - 4 Números + 2 Estrelas | PT: 6 | EU: 42 | Valor: € 1.313,28
+5.º Prémio - 4 Números + 1 Estrela | PT: 75 | EU: 1.028 | Valor: € 98,83
+6.º Prémio - 3 Números + 2 Estrelas | PT: 146 | EU: 1.746 | Valor: € 61,51
+7.º Prémio - 4 Números + 0 Estrelas | PT: 180 | EU: 2.299 | Valor: € 32,83
+8.º Prémio - 2 Números + 2 Estrelas | PT: 1.808 | EU: 25.080 | Valor: € 15,04
+9.º Prémio - 3 Números + 1 Estrela | PT: 2.986 | EU: 39.605 | Valor: € 10,62
+10.º Prémio - 3 Números + 0 Estrelas | PT: 6.467 | EU: 89.945 | Valor: € 8,71
+11.º Prémio - 1 Número + 2 Estrelas | PT: 9.028 | EU: 133.925 | Valor: € 7,08
+12.º Prémio - 2 Números + 1 Estrela | PT: 37.889 | EU: 555.933 | Valor: € 5,37
+13.º Prémio - 2 Números + 0 Estrelas | PT: 81.637 | EU: 1.236.937 | Valor: € 3,89
 ----------------------------------------

@@ -9107,6 +9107,105 @@
           "valor": "€ 3,82"
         }
       ]
+    },
+    {
+      "concurso": "103/2026",
+      "data": "25/12/2026",
+      "chave": "7 16 27 39 41 + 1 3",
+      "ordem_saida": "27 16 41 7 39 + 1 3",
+      "premios": [
+        {
+          "premio": "1.º Prémio",
+          "descricao": "5 Números + 2 Estrelas",
+          "vencedores_pt": "0",
+          "vencedores_eu": "1",
+          "valor": "€ 53.926.034,00"
+        },
+        {
+          "premio": "2.º Prémio",
+          "descricao": "5 Números + 1 Estrela",
+          "vencedores_pt": "0",
+          "vencedores_eu": "4",
+          "valor": "€ 189.424,68"
+        },
+        {
+          "premio": "3.º Prémio",
+          "descricao": "5 Números + 0 Estrelas",
+          "vencedores_pt": "4",
+          "vencedores_eu": "14",
+          "valor": "€ 12.649,04"
+        },
+        {
+          "premio": "4.º Prémio",
+          "descricao": "4 Números + 2 Estrelas",
+          "vencedores_pt": "6",
+          "vencedores_eu": "42",
+          "valor": "€ 1.313,28"
+        },
+        {
+          "premio": "5.º Prémio",
+          "descricao": "4 Números + 1 Estrela",
+          "vencedores_pt": "75",
+          "vencedores_eu": "1.028",
+          "valor": "€ 98,83"
+        },
+        {
+          "premio": "6.º Prémio",
+          "descricao": "3 Números + 2 Estrelas",
+          "vencedores_pt": "146",
+          "vencedores_eu": "1.746",
+          "valor": "€ 61,51"
+        },
+        {
+          "premio": "7.º Prémio",
+          "descricao": "4 Números + 0 Estrelas",
+          "vencedores_pt": "180",
+          "vencedores_eu": "2.299",
+          "valor": "€ 32,83"
+        },
+        {
+          "premio": "8.º Prémio",
+          "descricao": "2 Números + 2 Estrelas",
+          "vencedores_pt": "1.808",
+          "vencedores_eu": "25.080",
+          "valor": "€ 15,04"
+        },
+        {
+          "premio": "9.º Prémio",
+          "descricao": "3 Números + 1 Estrela",
+          "vencedores_pt": "2.986",
+          "vencedores_eu": "39.605",
+          "valor": "€ 10,62"
+        },
+        {
+          "premio": "10.º Prémio",
+          "descricao": "3 Números + 0 Estrelas",
+          "vencedores_pt": "6.467",
+          "vencedores_eu": "89.945",
+          "valor": "€ 8,71"
+        },
+        {
+          "premio": "11.º Prémio",
+          "descricao": "1 Número + 2 Estrelas",
+          "vencedores_pt": "9.028",
+          "vencedores_eu": "133.925",
+          "valor": "€ 7,08"
+        },
+        {
+          "premio": "12.º Prémio",
+          "descricao": "2 Números + 1 Estrela",
+          "vencedores_pt": "37.889",
+          "vencedores_eu": "555.933",
+          "valor": "€ 5,37"
+        },
+        {
+          "premio": "13.º Prémio",
+          "descricao": "2 Números + 0 Estrelas",
+          "vencedores_pt": "81.637",
+          "vencedores_eu": "1.236.937",
+          "valor": "€ 3,89"
+        }
+      ]
     }
   ]
 }
