@@ -274,6 +274,31 @@
           "valor": "15.220.656"
         }
       ]
+    },
+    {
+      "concurso": "012/2026",
+      "data": "25/12/2026",
+      "codigo": "SXL 22702",
+      "premio_nome": "1.º Prémio",
+      "vencedores": "1",
+      "estatisticas": [
+        {
+          "nome": "Receita ilíquida apostas",
+          "valor": "€ 4.694.906,70"
+        },
+        {
+          "nome": "Montante para prémios",
+          "valor": "€ 1.000.000,00"
+        },
+        {
+          "nome": "Nº de Registos",
+          "valor": "8.798.691"
+        },
+        {
+          "nome": "Nº de Códigos atribuídos",
+          "valor": "15.649.689"
+        }
+      ]
     }
   ]
 }
