@@ -769,3 +769,6 @@ Stacktrace:
 [2026-12-24 03:00:05] [santacasa] Concurso 102/2026 já está completo.
 [2026-12-24 17:00:54] [totoloto] Scraping via HTTP bem-sucedido
 [2026-12-24 17:00:54] [santacasa] Concurso 102/2026 já está completo.
+[2026-12-27 00:13:47] [totoloto] HTTP falhou: Prémios não encontrados. A tentar Selenium.
+[2026-12-27 00:13:52] [totoloto] Scraping via Selenium bem-sucedido
+[2026-12-27 00:13:52] [santacasa] Resultado do concurso 103/2026 adicionado ao JSON totoloto_sc_2026.
