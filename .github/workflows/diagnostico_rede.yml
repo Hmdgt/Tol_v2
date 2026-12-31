@@ -8,33 +8,39 @@ permissions:
 
 jobs:
   diagnostico:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 5
 
     steps:
-      - name: Validar DNS
+      - name: Identificar runner e testar rede
+        shell: bash
         run: |
-          getent ahosts www.jogossantacasa.pt || true
+          echo "Sistema: $RUNNER_OS"
+          echo "Imagem: $ImageOS"
+          echo "Versao: $ImageVersion"
 
-      - name: Testar conectividade HTTP
-        run: |
-          urls=(
-            "https://github.com"
-            "https://www.jogossantacasa.pt"
-            "https://www.jogossantacasa.pt/web/SCCartazResult/totolotoNew"
-            "https://www.jogossantacasa.pt/web/SCCartazResult/euroMilhoes"
-            "https://www.jogossantacasa.pt/web/ResultsBoard/EuroDreams"
-            "https://www.jogossantacasa.pt/web/SCCartazResult/m1lhao"
-          )
+          echo "IP publico do runner:"
+          curl -sS --max-time 10 https://api.ipify.org || true
 
-          for url in "${urls[@]}"; do
-            echo ""
-            echo "===== $url ====="
+          echo ""
+          echo "===== GITHUB ====="
 
-            curl -sS -L \
-              --connect-timeout 10 \
-              --max-time 25 \
-              -o /dev/null \
-              -w '\nHTTP: %{http_code}\nDNS: %{time_namelookup}s\nTCP: %{time_connect}s\nTLS: %{time_appconnect}s\nTotal: %{time_total}s\n' \
-              "$url" || echo "Falha curl: $?"
-          done
+          curl -sS -o /dev/null \
+            --connect-timeout 15 \
+            --max-time 30 \
+            -w 'HTTP: %{http_code}\nIP: %{remote_ip}\nTotal: %{time_total}s\n' \
+            https://github.com || echo "Falha curl: $?"
+
+          echo ""
+          echo "===== SANTA CASA ====="
+
+          curl -sS -o /dev/null \
+            --connect-timeout 15 \
+            --max-time 30 \
+            -w 'HTTP: %{http_code}\nIP: %{remote_ip}\nTCP: %{time_connect}s\nTLS: %{time_appconnect}s\nTotal: %{time_total}s\n' \
+            https://www.jogossantacasa.pt || echo "Falha curl: $?"
