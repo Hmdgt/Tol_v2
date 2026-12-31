@@ -1,0 +1,75 @@
+# horario: inverno
+name: Atualizar EuroDreams automaticamente
+'on':
+  schedule:
+  - cron: 0 21 * * 1
+  - cron: 0 22 * * 1
+  - cron: 0 23 * * 1
+  - cron: 0 10 * * 2
+  - cron: 0 21 * * 4
+  - cron: 0 22 * * 4
+  - cron: 0 23 * * 4
+  - cron: 0 10 * * 5
+  workflow_dispatch: null
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+    - uses: actions/checkout@v5
+      with:
+        fetch-depth: 0
+    - uses: actions/setup-python@v6
+      with:
+        python-version: '3.12'
+    - name: Instalar Chrome e ChromeDriver compativeis
+      id: chrome
+      uses: browser-actions/setup-chrome@v2
+      with:
+        chrome-version: stable
+        install-chromedriver: true
+      continue-on-error: true
+    - name: Instalar dependencias Python
+      run: python -m pip install requests==2.32.5 beautifulsoup4==4.13.4 selenium==4.55.0
+    - name: Validar ambiente
+      run: |
+        python --version
+        if [ -n "$CHROME_PATH" ]; then "$CHROME_PATH" --version || echo "Aviso: Chrome indisponivel"; fi
+        if [ -n "$CHROMEDRIVER_PATH" ]; then "$CHROMEDRIVER_PATH" --version || echo "Aviso: ChromeDriver indisponivel"; fi
+        python -m pip show requests beautifulsoup4 selenium
+      env:
+        CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        CHROMEDRIVER_PATH: ${{ steps.chrome.outputs.chromedriver-path }}
+    - name: Sincronizar com o repositorio remoto
+      run: |
+        git config user.name "github-actions[bot]"
+        git config user.email "github-actions[bot]@users.noreply.github.com"
+        git pull origin main --rebase
+    - name: Rodar script de scraping
+      run: python scripts/atualizar_eurodreams_sc.py
+      env:
+        CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        CHROMEDRIVER_PATH: ${{ steps.chrome.outputs.chromedriver-path }}
+    - name: Commit e push das alteracoes
+      run: |
+        git add -- dados/eurodreams_*.json dados/eurodreams_*.txt logs/eurodreams_log.txt
+        if git diff --cached --quiet; then
+          echo "Nenhuma alteracao"
+          exit 0
+        fi
+        git commit -m "Atualização automática EuroDreams"
+        for n in 1 2 3 4 5; do
+          if git push origin HEAD:main; then exit 0; fi
+          if [ "$n" -lt 5 ]; then sleep 15; fi
+        done
+        echo "Push falhou apos cinco tentativas; nao forcar"
+        exit 1
+    if: ${{ github.ref == 'refs/heads/main' }}
