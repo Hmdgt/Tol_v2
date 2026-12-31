@@ -778,3 +778,5 @@ Stacktrace:
 [2026-12-27 02:22:39] [santacasa] Concurso 103/2026 já está completo.
 [2026-12-27 17:03:47] [totoloto] Scraping via HTTP bem-sucedido
 [2026-12-27 17:03:47] [santacasa] Concurso 103/2026 já está completo.
+[2026-12-31 01:23:52] [totoloto] HTTP falhou: HTTPSConnectionPool(host='www.jogossantacasa.pt', port=443): Max retries exceeded with url: /web/SCCartazResult/totolotoNew (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jogossantacasa.pt', port=443) at 0x7ff33dbc0ad0>, 'Connection to www.jogossantacasa.pt timed out. (connect timeout=15)')). A tentar Selenium.
+[2026-12-31 01:26:07] [totoloto] Falha total: HTTPConnectionPool(host='localhost', port=54685): Read timed out. (read timeout=120)
