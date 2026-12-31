@@ -20,27 +20,39 @@ jobs:
       - name: Identificar runner e testar rede
         shell: bash
         run: |
+          echo "===== IDENTIFICACAO DO RUNNER ====="
+          echo "Data UTC: $(date -u)"
           echo "Sistema: $RUNNER_OS"
           echo "Imagem: $ImageOS"
           echo "Versao: $ImageVersion"
 
+          echo ""
           echo "IP publico do runner:"
-          curl -sS --max-time 10 https://api.ipify.org || true
+          curl -4 -sS --max-time 10 https://api.ipify.org || true
 
           echo ""
-          echo "===== GITHUB ====="
+          echo "===== DNS SANTA CASA ====="
+          nslookup www.jogossantacasa.pt || true
 
-          curl -sS -o /dev/null \
-            --connect-timeout 15 \
-            --max-time 30 \
-            -w 'HTTP: %{http_code}\nIP: %{remote_ip}\nTotal: %{time_total}s\n' \
-            https://github.com || echo "Falha curl: $?"
+          urls=(
+            "https://github.com"
+            "https://www.portugal.gov.pt"
+            "https://www.rtp.pt"
+            "http://www.jogossantacasa.pt"
+            "https://www.jogossantacasa.pt"
+          )
+
+          for url in "${urls[@]}"; do
+            echo ""
+            echo "===== $url ====="
+
+            curl -4 -sS \
+              --connect-timeout 10 \
+              --max-time 20 \
+              -o /dev/null \
+              -w '\nHTTP: %{http_code}\nIP: %{remote_ip}\nDNS: %{time_namelookup}s\nTCP: %{time_connect}s\nTLS: %{time_appconnect}s\nTotal: %{time_total}s\n' \
+              "$url" || echo "Falha curl: $?"
+          done
 
           echo ""
-          echo "===== SANTA CASA ====="
-
-          curl -sS -o /dev/null \
-            --connect-timeout 15 \
-            --max-time 30 \
-            -w 'HTTP: %{http_code}\nIP: %{remote_ip}\nTCP: %{time_connect}s\nTLS: %{time_appconnect}s\nTotal: %{time_total}s\n' \
-            https://www.jogossantacasa.pt || echo "Falha curl: $?"
+          echo "===== DIAGNOSTICO TERMINADO ====="
