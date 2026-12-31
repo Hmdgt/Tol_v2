@@ -1,0 +1,40 @@
+name: Diagnostico Rede Santa Casa
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Validar DNS
+        run: |
+          getent ahosts www.jogossantacasa.pt || true
+
+      - name: Testar conectividade HTTP
+        run: |
+          urls=(
+            "https://github.com"
+            "https://www.jogossantacasa.pt"
+            "https://www.jogossantacasa.pt/web/SCCartazResult/totolotoNew"
+            "https://www.jogossantacasa.pt/web/SCCartazResult/euroMilhoes"
+            "https://www.jogossantacasa.pt/web/ResultsBoard/EuroDreams"
+            "https://www.jogossantacasa.pt/web/SCCartazResult/m1lhao"
+          )
+
+          for url in "${urls[@]}"; do
+            echo ""
+            echo "===== $url ====="
+
+            curl -sS -L \
+              --connect-timeout 10 \
+              --max-time 25 \
+              -o /dev/null \
+              -w '\nHTTP: %{http_code}\nDNS: %{time_namelookup}s\nTCP: %{time_connect}s\nTLS: %{time_appconnect}s\nTotal: %{time_total}s\n' \
+              "$url" || echo "Falha curl: $?"
+          done
